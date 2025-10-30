@@ -9,8 +9,8 @@ body {
   font-size: 1.2rem;
   background-image: linear-gradient(
     to bottom,
-    hsl(120, 29%, 16%),
-    hsl(0, 0%, 31%)
+    hsl(120, 65%, 59%),
+    hsl(86, 30%, 5%)
   );
   min-height: 100vh;
   display: flex;
