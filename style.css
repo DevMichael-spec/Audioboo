@@ -9,7 +9,7 @@ body {
   font-size: 1.2rem;
   background-image: linear-gradient(
     to bottom,
-    hsl(0, 10%, 30%),
+    hsl(120, 29%, 16%),
     hsl(0, 0%, 31%)
   );
   min-height: 100vh;
