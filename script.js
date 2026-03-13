@@ -38,7 +38,7 @@ function capituloAnterior() {
     capitulo -= 1;
   }
 
-  audio.src = "/audios/" + capitulo + ".mp3";
+  audio.src = "./audios/" + capitulo + ".mp3";
   nomeCapitulo.innerText = "Capítulo " + capitulo;
 }
 
@@ -51,7 +51,7 @@ function proximoCapitulo() {
     capitulo = 1;
   }
 
-  audio.src = "/audios/" + capitulo + ".mp3";
+  audio.src = "./audios/" + capitulo + ".mp3";
   nomeCapitulo.innerText = "Capítulo " + capitulo;
 }
 
